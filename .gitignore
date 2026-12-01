@@ -1,0 +1,9 @@
+data/
+results/**/*.pth
+results/**/*.pt
+__pycache__/
+.ipynb_checkpoints/
+*.zip
+.env
+kaggle.json
+access_token
